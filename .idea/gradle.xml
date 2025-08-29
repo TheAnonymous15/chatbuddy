@@ -13,6 +13,7 @@
             <option value="$PROJECT_DIR$/ChatBot-Kotlin-GeminiAPI-main/app" />
           </set>
         </option>
+        <option name="resolveExternalAnnotations" value="false" />
       </GradleProjectSettings>
     </option>
   </component>
